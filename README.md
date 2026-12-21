@@ -206,7 +206,6 @@
 
 ## Контакты
 
-- GitHub: [@bangkoktaganrogg](https://github.com/bangkoktaganrogg)
 - TG: @qwempty0
 - email: mazoffc13@gmail.com
-- Готов обсудить задачи и вакансии — напишите мне в GitHub.
+- Готов обсудить задачи и вакансии.
