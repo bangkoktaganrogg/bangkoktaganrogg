@@ -45,6 +45,12 @@
 | **Данные и SQL** | Реляционное проектирование: таблицы, первичные и внешние ключи, связи, ограничения, индексы, нормализация, транзакции и ACID; SQL: `SELECT`, `JOIN`, `GROUP BY`, `HAVING`, подзапросы, CTE, начальное знакомство с оконными функциями; MySQL, DBeaver, pgAdmin, SQLiteStudio |
 | **Инструменты и разработка** | Python / Django (CRUD, авторизация, серверная логика, БД), C# / .NET Framework / Windows Forms, Object Pascal (Lazarus), 1С:Предприятие (конфигуратор), Bitrix24, n8n / Telegram Bot API / Google Sheets / LLM, Postman, Swagger, OpenAPI, REST API, JSON, XML, Markdown |
 
+## Сертификаты и курсы
+
+| Курс | Организация | Год | Подтверждение |
+| --- | --- | --- | --- |
+| Язык программирования PHP, 72 ч | НОУ «Интуит» | 2024 | [сертификат](assets/certificates/intuit-php-2024.jpg) |
+
 ## Проекты
 
 ### «Авиакасса» — проектирование информационной системы
